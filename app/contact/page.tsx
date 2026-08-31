@@ -25,6 +25,11 @@ export default function Contact() {
               <p className="contact-role">President & Chief Strategy Officer</p>
               <ContactButton />
             </div>
+            <div className="contact-person">
+              <p className="contact-name">Careers</p>
+              <p className="contact-role">Join qAI37</p>
+              <a className="contact-email" href="mailto:careers@qAI37.com">careers@qAI37.com</a>
+            </div>
           </div>
         </div>
       </section>
