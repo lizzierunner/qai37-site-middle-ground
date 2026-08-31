@@ -1,8 +1,5 @@
-import SignupForm from "@/components/SignupForm";
 import HeroViz from "@/components/HeroViz";
 import ContextVisualizer from "@/components/ContextVisualizer";
-import ArchitectureExplainer from "@/components/ArchitectureExplainer";
-import RouteStory from "@/components/RouteStory";
 
 const ROSTER = [
   { name: "Ted Stockwell", role: "Founder & CEO" },
@@ -30,15 +27,10 @@ export default function Home() {
             long, live, complicated work. We&apos;re building the software layer that
             changes that math.
           </p>
-          <div className="rise d4">
-            <SignupForm />
-          </div>
           </div>
           <HeroViz />
         </div>
       </section>
-
-      <RouteStory />
 
       {/* THESIS */}
       <section className="thesis">
@@ -74,41 +66,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* PIPELINE */}
-      <section className="pipeline">
-        <div className="wrap">
-          <span className="sec-eyebrow reveal">What the product does</span>
-          <h2 className="reveal s1">The interface stays familiar.<br />The execution path changes beneath it.</h2>
-          <div className="pipeline-steps reveal s2">
-            <div className="pipeline-step">
-              <span className="pipeline-num">01</span>
-              <p className="pipeline-label">Intercept</p>
-              <p className="pipeline-desc">Capture a supported inference call through the existing application interface.</p>
-            </div>
-            <div className="pipeline-connector" aria-hidden="true" />
-            <div className="pipeline-step">
-              <span className="pipeline-num">02</span>
-              <p className="pipeline-label">Qualify</p>
-              <p className="pipeline-desc">Determine whether the selected operation and target backend are eligible.</p>
-            </div>
-            <div className="pipeline-connector" aria-hidden="true" />
-            <div className="pipeline-step">
-              <span className="pipeline-num">03</span>
-              <p className="pipeline-label">Translate</p>
-              <p className="pipeline-desc">Map the operation into inspectable, vendor-targeted instructions.</p>
-            </div>
-            <div className="pipeline-connector" aria-hidden="true" />
-            <div className="pipeline-step">
-              <span className="pipeline-num">04</span>
-              <p className="pipeline-label">Return</p>
-              <p className="pipeline-desc">Bring the result back into the conventional application and fallback path.</p>
-            </div>
-          </div>
-          <p className="pipeline-note reveal s3">One application integration · multiple target formats · classical fallback intact</p>
-        </div>
-      </section>
-
-      <ArchitectureExplainer />
 
       {/* POSITIONING */}
       <section className="positioning">
@@ -138,14 +95,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="cta-band" id="join">
-        <div className="wrap">
-          <h2 className="reveal">Stay in the loop.</h2>
-          <p className="sec-lede reveal s1">Early access and founding updates when we&apos;re ready to talk.</p>
-          <div className="reveal s1"><SignupForm centered /></div>
-        </div>
-      </section>
     </div>
   );
 }
