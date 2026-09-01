@@ -284,6 +284,33 @@ footer{border-top:1px solid var(--line);padding:56px 0 36px}
 .p-news .news-section-label{display:block;font-family:var(--font-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);padding-bottom:0}
 .p-news .news-empty{padding:32px 0;border-bottom:1px solid var(--line);font-family:var(--font-mono);font-size:13px;color:var(--muted-2);letter-spacing:.06em}
 
+/* ======================== WIKI ======================== */
+.p-wiki .wiki-intro{padding:84px 0 52px;border-bottom:1px solid var(--line)}
+.p-wiki .wiki-intro h1{margin-bottom:18px}
+.wiki-status{font-family:var(--font-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);margin-top:28px}
+.wiki-body{padding:0 0 112px}
+.wiki-layout{display:grid;grid-template-columns:220px minmax(0,720px);gap:90px;align-items:start}
+.wiki-aside{position:sticky;top:128px;padding-top:58px}
+.wiki-nav-title{font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2);margin-bottom:15px}
+.wiki-nav{border-top:1px solid var(--line)}
+.wiki-nav a{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted);transition:color .2s,padding-left .2s}
+.wiki-nav a:hover{color:var(--text);padding-left:5px}.wiki-nav a span{font-family:var(--font-mono);font-size:10px;color:var(--cyan);padding-top:3px}
+.wiki-article{border-left:1px solid var(--line);padding:58px 0 0 54px}
+.wiki-section{padding:0 0 58px;margin-bottom:58px;border-bottom:1px solid var(--line);scroll-margin-top:132px}
+.wiki-section h2{font-size:clamp(30px,4vw,46px);max-width:17ch;margin-bottom:24px}
+.wiki-section>p{font-size:16px;color:var(--muted);line-height:1.75;max-width:64ch;margin:0 0 18px}.wiki-section>p:last-child{margin-bottom:0}
+.wiki-callout{margin:30px 0;padding:22px 24px;border-left:2px solid var(--cyan);background:var(--cyan-soft)}
+.wiki-callout-label{display:block;font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);margin-bottom:8px}.wiki-callout p{color:var(--text);font-family:var(--font-display);font-style:italic;font-size:20px;line-height:1.4}
+.wiki-principles{margin-top:34px;border-top:1px solid var(--line)}
+.wiki-principles>div{display:grid;grid-template-columns:42px 1fr;column-gap:16px;padding:21px 0;border-bottom:1px solid var(--line)}
+.wiki-principles span,.wiki-flow>li>span{font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;color:var(--cyan);padding-top:5px}.wiki-principles h3,.wiki-flow h3{font-family:var(--font-display);font-size:21px;line-height:1.2;font-weight:600;margin:0 0 6px}.wiki-principles p,.wiki-flow p{grid-column:2;color:var(--muted);font-size:14px;line-height:1.65}
+.wiki-flow{list-style:none;border-top:1px solid var(--line);margin-top:32px}.wiki-flow li{display:grid;grid-template-columns:42px 1fr;column-gap:16px;padding:24px 0;border-bottom:1px solid var(--line)}
+.wiki-glossary{border-top:1px solid var(--line);margin-top:30px}.wiki-glossary>div{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:21px 0;border-bottom:1px solid var(--line)}
+.wiki-glossary dt{font-family:var(--font-display);font-size:19px;font-weight:600}.wiki-glossary dd{font-size:14px;color:var(--muted);line-height:1.65}
+.wiki-next{padding:0 0 14px}.wiki-next .sec-eyebrow{margin-bottom:12px}.wiki-next a{font-family:var(--font-display);font-style:italic;font-size:26px;color:var(--text);transition:color .2s}.wiki-next a:hover{color:var(--cyan)}.wiki-next a span{color:var(--cyan);padding-left:8px}
+@media(max-width:860px){.wiki-layout{grid-template-columns:1fr;gap:0}.wiki-aside{position:static;padding:28px 0 0}.wiki-nav{display:grid;grid-template-columns:repeat(2,1fr);column-gap:24px}.wiki-article{border-left:0;padding:50px 0 0}.wiki-section{scroll-margin-top:104px}}
+@media(max-width:520px){.p-wiki .wiki-intro{padding:64px 0 38px}.wiki-body{padding-bottom:70px}.wiki-nav{grid-template-columns:1fr}.wiki-section{padding-bottom:44px;margin-bottom:44px}.wiki-glossary>div{grid-template-columns:1fr;gap:5px}.wiki-callout{padding:18px}.wiki-callout p{font-size:18px}}
+
 /* ======================== CONTACT ======================== */
 .p-contact .intro{padding:84px 0 100px}
 .p-contact .contact-grid{display:grid;grid-template-columns:1fr 1fr;margin-top:48px;border-top:1px solid var(--line)}
