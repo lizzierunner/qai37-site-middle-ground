@@ -6,6 +6,13 @@ export const metadata: Metadata = {
   description: "Get in touch with the qAI37 founding team.",
 };
 
+const openRoles = [
+  { title: "Research Engineer, Quantum/ML", dept: "Research", location: "San Francisco / Remote" },
+  { title: "Software Engineer, Platform", dept: "Engineering", location: "Remote" },
+  { title: "Product Designer", dept: "Design", location: "San Francisco" },
+  { title: "Operations & People Lead", dept: "Operations", location: "San Francisco" },
+];
+
 export default function Contact() {
   return (
     <div className="p-contact">
@@ -25,11 +32,31 @@ export default function Contact() {
               <p className="contact-role">President & Chief Strategy Officer</p>
               <ContactButton />
             </div>
-            <div className="contact-person">
-              <p className="contact-name">Careers</p>
-              <p className="contact-role">Join qAI37</p>
-              <a className="contact-email" href="mailto:careers@qAI37.com">careers@qAI37.com</a>
+          </div>
+          <div className="careers-section reveal s4">
+            <p className="contact-name">Careers</p>
+            <p className="contact-role">Join qAI37</p>
+            <p className="careers-copy">
+              We&apos;re a small team working at the intersection of quantum computing and AI.
+              Don&apos;t see a fit below but think you should be here anyway? Reach out.
+            </p>
+            <div className="careers-list">
+              {openRoles.map((role) => (
+                <div className="careers-item" key={role.title}>
+                  <div>
+                    <p className="careers-title">{role.title}</p>
+                    <p className="careers-meta">{role.dept} · {role.location}</p>
+                  </div>
+                  <a
+                    className="careers-apply"
+                    href={`mailto:careers@qAI37.com?subject=${encodeURIComponent(`Application: ${role.title}`)}`}
+                  >
+                    Apply →
+                  </a>
+                </div>
+              ))}
             </div>
+            <a className="contact-email careers-email" href="mailto:careers@qAI37.com">careers@qAI37.com</a>
           </div>
         </div>
       </section>

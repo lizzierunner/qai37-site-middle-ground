@@ -129,7 +129,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 36px}
 /* reveal */
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .82s cubic-bezier(.22,1,.36,1),transform .82s cubic-bezier(.22,1,.36,1)}
 .reveal.in{opacity:1;transform:none}
-.reveal.s1{transition-delay:.08s}.reveal.s2{transition-delay:.16s}.reveal.s3{transition-delay:.24s}
+.reveal.s1{transition-delay:.08s}.reveal.s2{transition-delay:.16s}.reveal.s3{transition-delay:.24s}.reveal.s4{transition-delay:.32s}
 
 /* icon squares */
 .ic,.mark{width:38px;height:38px;border-radius:4px;background:var(--cyan-soft);border:1px solid rgba(255,255,255,.15);display:grid;place-items:center;transition:box-shadow .25s}
@@ -293,6 +293,17 @@ footer{border-top:1px solid var(--line);padding:56px 0 36px}
 .p-contact .contact-name{font-family:var(--font-display);font-size:22px;font-weight:600;color:var(--text);margin-bottom:5px}
 .p-contact .contact-role{font-family:var(--font-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
 .p-contact .contact-email{font-family:var(--font-display);font-style:italic;font-size:clamp(20px,2.6vw,30px);color:var(--muted);transition:color .25s;display:inline-block}
+.p-contact .careers-section{padding:44px 0}
+.p-contact .careers-copy{font-size:14px;color:var(--muted-2);line-height:1.65;max-width:60ch;margin:8px 0 32px}
+.p-contact .careers-list{border-top:1px solid var(--line)}
+.p-contact .careers-item{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 0;border-bottom:1px solid var(--line);transition:padding-left .3s}
+.p-contact .careers-item:hover{padding-left:10px}
+.p-contact .careers-item:hover .careers-apply{color:var(--cyan)}
+.p-contact .careers-title{font-family:var(--font-display);font-size:18px;font-weight:500;color:var(--text);margin-bottom:4px}
+.p-contact .careers-meta{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.p-contact .careers-apply{font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);transition:color .2s;white-space:nowrap}
+.p-contact .careers-email{margin-top:36px}
+@media(max-width:640px){.p-contact .careers-item{flex-direction:column;align-items:flex-start;gap:10px}}
 /* ======================== 404 PAGE ======================== */
 .p-notfound .intro{padding:120px 0 140px;min-height:55vh;display:flex;align-items:center}
 
